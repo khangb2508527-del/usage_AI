@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+dist/
+
+# Runtime data (portable mode keeps data next to the exe)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.vault
+*.vault.bak
+
+# User/IDE files
+*.user
+*.suo
+.vs/
+.idea/
